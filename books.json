@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Duna",
+        "author": "Frank Herbert",
+        "year": 1965,
+        "available": true
+    },
+    {
+        "title": "1984",
+        "author": "George Orwell",
+        "year": 1949,
+        "available": false
+    },
+    {
+        "title": "R.U.R.",
+        "author": "Karel Čapek",
+        "year": 1920,
+        "available": true
+    }
+]

@@ -1,0 +1,1 @@
+Knihovna pro praci a analyzu s textem

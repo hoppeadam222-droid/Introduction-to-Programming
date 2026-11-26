@@ -1,0 +1,4 @@
+2026-11-05 08:42 | Toto je prvni zaznam.
+2026-11-12 08:26 | Zkouska zapisu a pokracovani ve vyvoji deniku
+2026-11-12 08:43 | pridat
+2026-11-19 07:58 | testovy zaznam
